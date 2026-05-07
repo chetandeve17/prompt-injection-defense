@@ -574,8 +574,7 @@ Chetan Deve
 
 # 🔗 GitHub
 
-Add your repository link here:
 
 ```text
-https://github.com/yourusername/prompt-injection-defense
+https://github.com/chetandeve17/prompt-injection-defense
 ```
